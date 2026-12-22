@@ -1,0 +1,118 @@
+@charset "utf-8";
+.site-blocks-cover{
+    background-image: url(assets/images/illustration/hero_1.jpg);
+}
+.container {
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+}
+.aa{
+    background-image: url("/assets/images/illustration/blog_1.jpg");
+}
+form {
+    display: block;
+    margin-top: 0em;
+    unicode-bidi: isolate;
+}
+.text-left {
+    text-align: left !important;
+}
+.shop{
+    width: 160px;
+    height: 40px;
+    font-size: 20px;
+    letter-spacing: 4px;
+    margin-left: 600px;
+}
+.icon{
+    margin-top: 40px;
+    margin-right: 140px;
+    text-align:left;
+}
+.role1{
+    margin-bottom: 200px;
+}
+.container1{
+    padding-top: 80px;
+}
+.container2{
+    padding-top: 100px;
+}
+.text{
+    margin-bottom: 40px;
+}
+.flex{
+    display: flex;
+}
+.fluid{
+    text-align: left;
+}
+.header{
+    color: black; 
+    margin-left: 400px;  
+}
+.ff{
+    color:rgb(140, 146, 160); 
+}
+#menu{
+    text-align: left;
+    list-style: none;
+    margin: 0;
+    padding: 10px;
+    list-style: none;
+}
+#menu li{
+    display: inline-block;
+}
+#menu li a{
+    color: black;
+    padding: 15px 10px;
+    display: block;
+}
+.container3{
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.con-1{
+    padding-top: 80px;
+}
+.site-blocks-cover{
+    background-image: url(/assets/images/illustration/hero_1.jpg);
+    height: 800px;
+}
+.NN{
+    margin-left: 80px;
+    margin-right: 77px;
+    margin-top: 200px;
+    line-height: 60px;
+    font-size: 50px;
+    text-align: left;
+}
+.sit{
+    margin-right: 40px;
+    margin-left: 80px;
+    font-size: 20px; 
+    line-height: 35px;
+    text-align:left ;
+}
+.AA{
+    margin-right: 260px;
+    font-size: large;
+}
+.Product-2{
+    margin-right: 200px;
+}
+.product-1{
+    display: flex;
+}
+.img-fluid1{
+    padding-top: 40px;
+    display: flex;
+    text-decoration: none;
+}
+.icon-heart:before {
+    content: "\f004";
+} 
